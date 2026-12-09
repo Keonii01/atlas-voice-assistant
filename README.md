@@ -47,4 +47,4 @@ Then send me the filled card and your atlas.log file. To find the log, press the
 
 Built by Osho Moboluware (Keon). The source code is not public yet.
 
-Contact: [oshomoboluwareo@gmail.com | +234-913-733-0077]
+Contact: oshomoboluwareo@gmail.com | +234-913-733-0077
