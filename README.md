@@ -1,6 +1,10 @@
 # ATLAS
 
-**An offline voice assistant for Windows.** Say "hey Atlas", wait for the beep, then say a command like "volume up", "open Notepad then maximize" or "close Chrome".
+**Audio-Triggered Local Assistant System.** An offline voice assistant for Windows.
+
+Most software makes you learn how it works. ATLAS does the opposite: its job is to understand *you*, and to work for you the way *you* want it to work.
+
+Say "hey Atlas", wait for the beep, then say a command like "volume up", "open Notepad then maximize" or "close Chrome".
 
 No cloud. No account. No internet while it runs. The wake word, the speech recognition and the voice all run on your own PC.
 
@@ -38,6 +42,9 @@ Works on Windows 10 and Windows 11. It needs a microphone. The installer is abou
 
 ## Good to know
 
+- **ATLAS needs your microphone.** If it cannot hear you, open Windows Settings, then Privacy (or Privacy and security), then Microphone, and make sure desktop apps are allowed to use it.
+- **The first start can take a little while**, especially on older PCs. ATLAS plays a soft sound when it has finished loading and is ready to listen.
+- **To pause or stop it**, click the ATLAS ring in the system tray. The flyout has Pause listening and Quit.
 - **Some apps open slowly.** ATLAS shows a small message at the top of your screen the moment it understands you, for example "Opening WhatsApp." If the window takes a few seconds to appear, that is the app starting up. It is not ATLAS being slow.
 - **Wait for the beep** after "hey Atlas" on the first command. After that, follow-ups need no wake word and no beep.
 - **It listens a little longer after each command.** That is how follow-ups work.
