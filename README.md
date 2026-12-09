@@ -39,7 +39,7 @@ This is version 0.1.0, a test build. It works for 14 days from the first time yo
 
 ## Help me test it
 
-Please fill in the test card (about 30 minutes): [PASTE THE TEST CARD LINK HERE]
+Please fill in the test card (about 30 minutes): https://docs.google.com/forms/d/e/1FAIpQLSc3e79cuILuJaKEl0dvT7rvYbK1HogOjnx0jyjB6iMjD-Hpmg/viewform
 
 Then send me the filled card and your atlas.log file. To find the log, press the Windows key and R together, type %APPDATA%\ATLAS and press Enter.
 
