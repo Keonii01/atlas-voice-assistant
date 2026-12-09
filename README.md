@@ -1,50 +1,80 @@
 # ATLAS
 
-**Audio-Triggered Local Assistant System.** An offline voice assistant for Windows. Say "hey Atlas", wait for the beep, then say a command.
+**An offline voice assistant for Windows.** Say "hey Atlas", wait for the beep, then say a command like "volume up", "open Notepad then maximize" or "close Chrome".
 
-## What it can do
+No cloud. No account. No internet while it runs. The wake word, the speech recognition and the voice all run on your own PC.
 
-- Volume, brightness, screenshots, lock, time and battery
-- Open apps and folders, and close them
-- Move windows: "put Notepad on the left side", maximize, minimize, restore
-- Media keys: play, pause, next track
-- Two commands in one: "open Spotify and play music"
-- Plain English: if it is unsure it asks "Did you mean...?" and remembers your answer
-- Dictation: speak and it types into the app you choose (optional download)
+> **This is an early test build (v0.1.0-test).** It is for a small group of testers and it stops working after 14 days. Your feedback decides what gets fixed first.
 
-## Private by design
+---
 
-The wake word, speech recognition and the voice all run on your own PC. There is no account and no cloud, and ATLAS does not need the internet while you use it. It only reacts after you say "hey Atlas".
+## What you can say
 
-It keeps a plain text log of what it heard (atlas.log) on your PC to help with testing. That file never leaves your PC unless you choose to send it.
+| Area | Examples |
+| --- | --- |
+| Sound | "volume up", "volume fifty percent", "mute" |
+| Apps | "open Spotify", "switch to Chrome", "close Notepad" |
+| Windows | "snap Chrome left", "maximize Notepad", "restore Notepad" |
+| Chains | "open Notepad then maximize", "open Spotify then play music" |
+| Media | "play music", "pause", "next song", "restart the song" |
+| System | "take a screenshot", "what time is it", "lock my PC" |
+| Dictation | "start dictation", then talk, then "stop dictation" |
+| Your PC's apps | "scan for apps" teaches ATLAS the apps installed on your PC |
 
-The internet is used only for two optional things during setup: a Microsoft component the setup window needs on some PCs, and the dictation model if you tick it.
+**No need to say "hey Atlas" every time.** After a command, ATLAS keeps listening for about 6 seconds. Say the next command straight away. Serious commands (shutdown, restart, sign out) always need the wake word.
 
-## Download
-
-Go to **Releases** (on the right of this page) and download `ATLAS-Setup.exe` from the latest release. You need Windows 10 or 11 and a working microphone.
+If ATLAS is unsure, it asks "Did you mean ...?". Say yes or no. After a "no", just say what you meant.
 
 ## Install
 
-1. Run `ATLAS-Setup.exe`.
-2. Windows may show "Windows protected your PC", because the app is new and not signed yet. Click **More info**, then **Run anyway**.
-3. Follow the setup. A short wizard tunes ATLAS to your microphone and room.
-4. Say "hey Atlas", wait for the beep, and try a command.
+1. Go to the https://github.com/Keonii01/atlas-voice-assistant/releases and download `ATLAS-Setup.exe`.
+2. Run it. Windows may show a blue **"Windows protected your PC"** screen, because this test build is not signed yet. Click **More info**, then **Run anyway**.
+3. Follow the installer. A short setup window opens the first time ATLAS starts: pick your microphone, stay quiet for a few seconds, and say "hey Atlas" three times.
+4. Look for the ATLAS ring in the system tray (bottom right, near the clock). It has small eyes that blink.
 
-To check your download is exactly what I built, compare its SHA256 hash with the one in the release notes. In PowerShell: Get-FileHash ATLAS-Setup.exe -Algorithm SHA256
+Works on Windows 10 and Windows 11. It needs a microphone. The installer is about 330 MB. Dictation needs an extra download of about 150 to 480 MB, which the installer lets you choose.
 
-## About this test build
+**Check the download if you like.** The SHA256 and the VirusTotal result are written in the release notes.
 
-This is version 0.1.0, a test build. It works for 14 days from the first time you start it, and it stops for everyone on 1 January 2027. When it ends it tells you and asks if you want it removed. It never removes itself unless you say yes.
+## Good to know
+
+- **Some apps open slowly.** ATLAS shows a small message at the top of your screen the moment it understands you, for example "Opening WhatsApp." If the window takes a few seconds to appear, that is the app starting up. It is not ATLAS being slow.
+- **Wait for the beep** after "hey Atlas" on the first command. After that, follow-ups need no wake word and no beep.
+- **It listens a little longer after each command.** That is how follow-ups work.
+- **Older PCs** (about 2012-era) take longer to start, and their second-guessing step takes 4 to 5 seconds. Everything still works.
+- **In a loud room or with a video playing**, ATLAS may wake by mistake. Pause it from the tray or use the shortcut **Ctrl+Alt+Space**, which wakes it without the name.
+- **Unusual app names** such as inZOI may not be understood yet. Smarter app names are on the list.
+- **"Restart the song"** presses Previous. In the first 3 seconds of a song, Spotify goes to the earlier track instead.
+- **Nothing leaves your PC.** ATLAS keeps a small log of what it heard in `%APPDATA%\ATLAS\atlas.log`. It never sends it anywhere. If you report a problem, you may be asked to share part of it.
 
 ## Help me test it
 
-Please fill in the test card (about 30 minutes): https://docs.google.com/forms/d/e/1FAIpQLSc3e79cuILuJaKEl0dvT7rvYbK1HogOjnx0jyjB6iMjD-Hpmg/viewform
+Please use ATLAS normally for a day or two, then fill in the short feedback form: https://docs.google.com/forms/d/e/1FAIpQLSc3e79cuILuJaKEl0dvT7rvYbK1HogOjnx0jyjB6iMjD-Hpmg/viewform?usp=sharing&ouid=107256855015973592198
 
-Then send me the filled card and your atlas.log file. To find the log, press the Windows key and R together, type %APPDATA%\ATLAS and press Enter.
+Things worth paying attention to while you use it:
 
-## About
+- Does "hey Atlas" wake it when you say it, and does it stay quiet when you do not?
+- Does it understand your accent and your microphone?
+- Which command did it get wrong, and what did you say?
+- Did it ever wake by itself (from music, a video, or people talking)?
+- Do follow-ups feel natural, or does the 6-second window get in the way?
+- Which apps did it fail to open, and which ones were slow?
 
-Built by Osho Moboluware (Keon). The source code is not public yet.
+If something goes wrong, note what you said and what happened. A short description is enough.
 
-Contact: oshomoboluwareo@gmail.com | +234-913-733-0077
+## Test build rules
+
+- It stops after 14 days, or on the end date written in the release notes, whichever comes first. When it ends, ATLAS tells you and offers to remove itself.
+- To remove it any time: Windows Settings, Apps, ATLAS, Uninstall.
+
+## Roadmap
+
+Finish Version 1 with the test round. Then a settings window, live dictation, smarter app names, and a small set of safe PC-fixing skills. Everything optional that needs the internet will be clearly separate from the offline core.
+
+## Contact
+
+Built by **Osho Moboluware (Keon)**. Questions and bug reports: oshomoboluwareo@gmail.com
+
+---
+
+*Built with Python, Vosk, Piper, Whisper, pycaw and pywin32, with a React interface in pywebview.*
