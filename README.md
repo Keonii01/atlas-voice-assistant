@@ -27,7 +27,7 @@ If ATLAS is unsure, it asks "Did you mean ...?". Say yes or no. After a "no", ju
 
 ## Install
 
-1. Go to the https://github.com/Keonii01/atlas-voice-assistant/releases and download `ATLAS-Setup.exe`.
+1. Go to the **https://github.com/Keonii01/atlas-voice-assistant/releases** and download `ATLAS-Setup.exe`.
 2. Run it. Windows may show a blue **"Windows protected your PC"** screen, because this test build is not signed yet. Click **More info**, then **Run anyway**.
 3. Follow the installer. A short setup window opens the first time ATLAS starts: pick your microphone, stay quiet for a few seconds, and say "hey Atlas" three times.
 4. Look for the ATLAS ring in the system tray (bottom right, near the clock). It has small eyes that blink.
@@ -49,7 +49,7 @@ Works on Windows 10 and Windows 11. It needs a microphone. The installer is abou
 
 ## Help me test it
 
-Please use ATLAS normally for a day or two, then fill in the short feedback form: https://docs.google.com/forms/d/e/1FAIpQLSc3e79cuILuJaKEl0dvT7rvYbK1HogOjnx0jyjB6iMjD-Hpmg/viewform?usp=sharing&ouid=107256855015973592198
+Please use ATLAS normally for a day or two, then fill in the short feedback form: **https://docs.google.com/forms/d/e/1FAIpQLSc3e79cuILuJaKEl0dvT7rvYbK1HogOjnx0jyjB6iMjD-Hpmg/viewform?usp=sharing&ouid=107256855015973592198**
 
 Things worth paying attention to while you use it:
 
